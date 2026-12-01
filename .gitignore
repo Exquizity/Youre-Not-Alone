@@ -23,4 +23,7 @@ run
 runs
 run-data
 
+# local runtime testing mods
+testinglibs/
+
 repo
