@@ -1,0 +1,16 @@
+{
+  "ambience1": {
+    "category": "ambient",
+    "sounds": [
+      "yourenotalone:weird_ambience_1"
+    ]
+  },
+
+  "rumble": {
+    "category": "ambient",
+    "subtitle": "yourenotalone.subtitle.rumble",
+    "sounds": [
+      "yourenotalone:rumbling"
+    ]
+  }
+}
