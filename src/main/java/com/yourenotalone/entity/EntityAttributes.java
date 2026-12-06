@@ -8,7 +8,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.event.entity.EntityAttributeCreationEvent;
 
-@EventBusSubscriber(modid = YoureNotAlone.MODID, bus = EventBusSubscriber.Bus.MOD)
+@EventBusSubscriber(modid = YoureNotAlone.MODID)
 public class EntityAttributes {
     @SubscribeEvent
     public static void onEntityAttributes(EntityAttributeCreationEvent event) {
