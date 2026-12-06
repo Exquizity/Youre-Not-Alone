@@ -1,0 +1,31 @@
+package com.yourenotalone.registry;
+
+import com.yourenotalone.YoureNotAlone;
+import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
+import com.yourenotalone.entity.watcher.WatcherEntity;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.entity.MobCategory;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public final class ModEntities {
+    public static final DeferredRegister<EntityType<?>> ENTITIES =
+            DeferredRegister.create(Registries.ENTITY_TYPE, YoureNotAlone.MODID);
+
+    public static final DeferredHolder<EntityType<?>, EntityType<BrokenWatchingEntity>> BROKEN_WATCHING =
+            ENTITIES.register("broken_watching", () -> EntityType.Builder
+                    .of(BrokenWatchingEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f)
+                    .clientTrackingRange(10)
+                    .build("broken_watching"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<WatcherEntity>> WATCHER =
+            ENTITIES.register("watcher", () -> EntityType.Builder
+                    .of(WatcherEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f)
+                    .clientTrackingRange(10)
+                    .build("watcher"));
+
+    private ModEntities() {}
+}

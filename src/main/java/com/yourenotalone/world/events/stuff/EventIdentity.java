@@ -16,5 +16,6 @@ public interface EventIdentity {
         return ResourceLocation.fromNamespaceAndPath(YoureNotAlone.MODID, name.toLowerCase(Locale.ROOT));
     }
     default int minday() {return 0;} // minimum day this event can occur
+    default boolean isStory() {return false;}
     void execute(EventContext context);
 }
