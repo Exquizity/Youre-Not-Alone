@@ -2,6 +2,7 @@ package com.yourenotalone.registry;
 
 import com.yourenotalone.YoureNotAlone;
 import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
+import com.yourenotalone.entity.playersoul.stealitem.PlayerSoulStealItemEntity;
 import com.yourenotalone.entity.watcher.WatcherEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
@@ -26,6 +27,13 @@ public final class ModEntities {
                     .sized(0.6f, 1.95f)
                     .clientTrackingRange(10)
                     .build("watcher"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<PlayerSoulStealItemEntity>> PLAYERSOUL_STEALITEM =
+            ENTITIES.register("playersoul_stealitem", () -> EntityType.Builder
+                    .of(PlayerSoulStealItemEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f)
+                    .clientTrackingRange(10)
+                    .build("playersoul_stealitem"));
 
     private ModEntities() {}
 }
