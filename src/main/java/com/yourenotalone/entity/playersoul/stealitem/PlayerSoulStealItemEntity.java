@@ -124,6 +124,13 @@ public class PlayerSoulStealItemEntity extends Monster {
         counter++;
 
         if (phase == 0) {
+            if (getSkinOwner().isEmpty()) { // keeps the same skin after a reload
+                List<ServerPlayer> players = ((ServerLevel) level()).getServer().getPlayerList().getPlayers();
+                if (!players.isEmpty()) {
+                    ServerPlayer chosen = players.get(random.nextInt(players.size()));
+                    entityData.set(skin_owner, Optional.of(chosen.getUUID()));
+                }
+            }
             phase = 1;
 
         }
