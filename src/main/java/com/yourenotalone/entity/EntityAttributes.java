@@ -1,6 +1,7 @@
 package com.yourenotalone.entity;
 
 import com.yourenotalone.YoureNotAlone;
+import com.yourenotalone.entity.broken.chasing.BrokenChasingEntity;
 import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
 import com.yourenotalone.entity.playersoul.stealitem.PlayerSoulStealItemEntity;
 import com.yourenotalone.entity.remnant.RemnantEntity;
@@ -16,6 +17,7 @@ public class EntityAttributes {
     @SubscribeEvent
     public static void onEntityAttributes(EntityAttributeCreationEvent event) {
         event.put(ModEntities.BROKEN_WATCHING.get(), BrokenWatchingEntity.createAttributes().build());
+        event.put(ModEntities.BROKEN_CHASING.get(), BrokenChasingEntity.createAttributes().build());
         event.put(ModEntities.WATCHER.get(), WatcherEntity.createAttributes().build());
         event.put(ModEntities.PLAYERSOUL_STEALITEM.get(), PlayerSoulStealItemEntity.createAttributes().add(Attributes.MOVEMENT_SPEED, 0.25).add(Attributes.ATTACK_DAMAGE, 3.0).build());
         event.put(ModEntities.REMNANT.get(), RemnantEntity.createAttributes().build());
