@@ -13,6 +13,8 @@ public final class ModSounds {
 
     public static final DeferredHolder<SoundEvent, SoundEvent> AMBIENCE1 = sound("ambience1");
     public static final DeferredHolder<SoundEvent, SoundEvent> RUMBLE = sound("rumble");
+    public static final DeferredHolder<SoundEvent, SoundEvent> REMNANT_SPAWN = sound("remnant_spawn");
+    public static final DeferredHolder<SoundEvent, SoundEvent> REMNANT_TRIGGER = sound("remnant_trigger");
 
     private static DeferredHolder<SoundEvent, SoundEvent> sound(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(

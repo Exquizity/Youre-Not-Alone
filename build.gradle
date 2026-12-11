@@ -91,6 +91,8 @@ configurations {
 
 dependencies {
 
+    compileOnly files('testinglibs/geckolib-neoforge-1.21.1-4.9.5.jar')
+
     localRuntime fileTree(dir: 'testinglibs', include: ['*.jar'])
 
     // Specify the version of Minecraft to use.

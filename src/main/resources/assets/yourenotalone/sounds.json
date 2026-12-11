@@ -12,5 +12,21 @@
     "sounds": [
       "yourenotalone:rumbling"
     ]
+  },
+
+  "remnant_spawn": {
+    "category": "hostile",
+    "subtitle": "yourenotalone.subtitle.remnant_spawn",
+    "sounds": [
+      "yourenotalone:remnant_spawn"
+    ]
+  },
+
+  "remnant_trigger": {
+    "category": "hostile",
+    "subtitle": "yourenotalone.subtitle.remnant_trigger",
+    "sounds": [
+      "yourenotalone:remnant_trigger"
+    ]
   }
 }

@@ -1,5 +1,8 @@
 {
   "itemGroup.yourenotalone": "You're Not Alone",
   "yourenotalone.subtitle.ambience1": "Eerie Ambience",
-  "yourenotalone.subtitle.rumble": "Rumbling"
+  "yourenotalone.subtitle.rumble": "Rumbling",
+  "yourenotalone.subtitle.remnant_spawn": "Something Arrives",
+  "yourenotalone.subtitle.remnant_trigger": "It Noticed You",
+  "entity.yourenotalone.remnant": "Remnant"
 }
