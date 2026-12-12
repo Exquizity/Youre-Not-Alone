@@ -1,11 +1,11 @@
 package com.yourenotalone.entity.broken.chasing;
 
 import com.yourenotalone.entity.broken.BrokenEntity;
+import com.yourenotalone.util.PlayerUtil;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EntityType;
-import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
 public class BrokenChasingEntity extends BrokenEntity {
@@ -22,16 +22,14 @@ public class BrokenChasingEntity extends BrokenEntity {
             return;
         }
 
-        Player nearest = level().getNearestPlayer(this, 2000);
-        if (nearest instanceof ServerPlayer target) {
-            if (counter == 10) {
-                getNavigation().moveTo(target.getX(), target.getY(), target.getZ(), 0.65);
-                counter = 0;
-            }
+        ServerPlayer target = PlayerUtil.getPlayerInRangeOfBlockpos(level(), blockPosition(), 2000);
+        if (target != null && counter == 10) {
+            getNavigation().moveTo(target.getX(), target.getY(), target.getZ(), 0.5);
+            counter = 0;
         }
 
-        Player close = level().getNearestPlayer(this, 3);
-        if (close instanceof ServerPlayer victim) {
+        ServerPlayer victim = PlayerUtil.getPlayerInRangeOfBlockpos(level(), blockPosition(), 3);
+        if (victim != null) {
             victim.hurt(level().damageSources().mobAttack(this), 9.5f);
             victim.addEffect(new MobEffectInstance(MobEffects.BLINDNESS, 60, 2, false, true), victim);
             victim.addEffect(new MobEffectInstance(MobEffects.WITHER, 20, 3, false, true), victim);

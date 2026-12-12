@@ -28,5 +28,19 @@
     "sounds": [
       "yourenotalone:remnant_trigger"
     ]
+  },
+
+  "broken_kill": {
+    "category": "hostile",
+    "sounds": [
+      "yourenotalone:broken_kill"
+    ]
+  },
+
+  "broken_chase": {
+    "category": "hostile",
+    "sounds": [
+      "yourenotalone:broken_chase"
+    ]
   }
 }

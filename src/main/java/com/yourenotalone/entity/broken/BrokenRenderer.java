@@ -2,6 +2,7 @@ package com.yourenotalone.entity.broken;
 
 import com.yourenotalone.YoureNotAlone;
 import com.yourenotalone.entity.broken.chasing.BrokenChasingEntity;
+import com.yourenotalone.entity.broken.real_chase.BrokenRealChaseEntity;
 import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
 import com.yourenotalone.registry.ModEntities;
 import net.minecraft.client.model.HumanoidModel;
@@ -35,5 +36,7 @@ public class BrokenRenderer<T extends BrokenEntity> extends HumanoidMobRenderer<
                 ctx -> new BrokenRenderer<BrokenWatchingEntity>(ctx));
         event.registerEntityRenderer(ModEntities.BROKEN_CHASING.get(),
                 ctx -> new BrokenRenderer<BrokenChasingEntity>(ctx));
+        event.registerEntityRenderer(ModEntities.BROKEN_REAL_CHASE.get(),
+                ctx -> new BrokenRenderer<BrokenRealChaseEntity>(ctx));
     }
 }

@@ -2,6 +2,7 @@ package com.yourenotalone.registry;
 
 import com.yourenotalone.YoureNotAlone;
 import com.yourenotalone.entity.broken.chasing.BrokenChasingEntity;
+import com.yourenotalone.entity.broken.real_chase.BrokenRealChaseEntity;
 import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
 import com.yourenotalone.entity.playersoul.stealitem.PlayerSoulStealItemEntity;
 import com.yourenotalone.entity.remnant.RemnantEntity;
@@ -29,6 +30,13 @@ public final class ModEntities {
                     .sized(0.6f, 1.95f)
                     .clientTrackingRange(10)
                     .build("broken_chasing"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<BrokenRealChaseEntity>> BROKEN_REAL_CHASE =
+            ENTITIES.register("broken_real_chase", () -> EntityType.Builder
+                    .of(BrokenRealChaseEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f)
+                    .clientTrackingRange(10)
+                    .build("broken_real_chase"));
 
     public static final DeferredHolder<EntityType<?>, EntityType<WatcherEntity>> WATCHER =
             ENTITIES.register("watcher", () -> EntityType.Builder
