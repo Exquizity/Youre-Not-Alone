@@ -1,8 +1,7 @@
 //  I COULDNT THINK OF A BETTER NAME FOR THIS OK
-package com.yourenotalone.world.events.stuff;
+package com.yourenotalone.world.events;
 
 import com.yourenotalone.YoureNotAlone;
-import com.yourenotalone.world.events.EventContext;
 import net.minecraft.resources.ResourceLocation;
 
 import java.util.Locale;

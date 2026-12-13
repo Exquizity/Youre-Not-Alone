@@ -3,7 +3,6 @@ package com.yourenotalone.world.events;
 import com.mojang.logging.LogUtils;
 
 import com.yourenotalone.YoureNotAlone;
-import com.yourenotalone.world.events.stuff.EventIdentity;
 import net.neoforged.fml.ModList;
 import net.neoforged.neoforgespi.language.ModFileScanData;
 import org.slf4j.Logger;

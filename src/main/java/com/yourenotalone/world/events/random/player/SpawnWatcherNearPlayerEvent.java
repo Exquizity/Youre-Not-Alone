@@ -3,7 +3,7 @@ package com.yourenotalone.world.events.random.player;
 import com.yourenotalone.entity.watcher.WatcherEntity;
 import com.yourenotalone.registry.ModEntities;
 import com.yourenotalone.world.events.EventContext;
-import com.yourenotalone.world.events.stuff.EventIdentity;
+import com.yourenotalone.world.events.EventIdentity;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.levelgen.Heightmap;

@@ -1,10 +1,12 @@
 package com.yourenotalone.util;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.level.Level;
 
+import java.util.List;
 import java.util.function.Consumer;
 
 public class PlayerUtil {
@@ -20,6 +22,12 @@ public class PlayerUtil {
             if (player.blockPosition().closerThan(pos, range)) {
                 action.accept(player);
             }
+        }
+    }
+
+    public static void runForEachPlayerInServer(MinecraftServer server, Consumer<ServerPlayer> action) {
+        for (ServerPlayer player : List.copyOf(server.getPlayerList().getPlayers())) {
+            action.accept(player);
         }
     }
 

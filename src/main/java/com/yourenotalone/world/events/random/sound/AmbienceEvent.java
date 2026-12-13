@@ -1,9 +1,8 @@
 package com.yourenotalone.world.events.random.sound;
 
-import com.yourenotalone.YoureNotAlone;
 import com.yourenotalone.registry.ModSounds;
 import com.yourenotalone.world.events.EventContext;
-import com.yourenotalone.world.events.stuff.EventIdentity;
+import com.yourenotalone.world.events.EventIdentity;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;

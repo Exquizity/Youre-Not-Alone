@@ -42,5 +42,12 @@
     "sounds": [
       "yourenotalone:broken_chase"
     ]
+  },
+
+  "broken_enraging": {
+    "category": "hostile",
+    "sounds": [
+      "yourenotalone:broken_enraging"
+    ]
   }
 }

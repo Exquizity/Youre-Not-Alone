@@ -1,7 +1,7 @@
 package com.yourenotalone.world.events.random.player;
 
 import com.yourenotalone.world.events.EventContext;
-import com.yourenotalone.world.events.stuff.EventIdentity;
+import com.yourenotalone.world.events.EventIdentity;
 import net.minecraft.server.level.ServerPlayer;
 
 public class DisplacePlayerEvent implements EventIdentity {

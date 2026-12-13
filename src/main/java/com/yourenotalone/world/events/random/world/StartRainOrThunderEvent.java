@@ -1,7 +1,7 @@
 package com.yourenotalone.world.events.random.world;
 
 import com.yourenotalone.world.events.EventContext;
-import com.yourenotalone.world.events.stuff.EventIdentity;
+import com.yourenotalone.world.events.EventIdentity;
 
 public class StartRainOrThunderEvent implements EventIdentity {
     @Override

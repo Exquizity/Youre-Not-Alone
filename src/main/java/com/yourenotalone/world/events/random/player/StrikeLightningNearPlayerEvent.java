@@ -1,33 +1,33 @@
 package com.yourenotalone.world.events.random.player;
 
 import com.yourenotalone.world.events.EventContext;
-import com.yourenotalone.world.events.stuff.EventIdentity;
+import com.yourenotalone.world.events.EventIdentity;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.LightningBolt;
-import net.minecraft.world.level.levelgen.Heightmap;;
+import net.minecraft.world.level.levelgen.Heightmap;
 
 public class StrikeLightningNearPlayerEvent implements EventIdentity {
     @Override
     public void execute(EventContext context) {
-        LightningBolt lightningBolt = EntityType.LIGHTNING_BOLT.create(context.getLevel());
         ServerPlayer target = context.getRandomPlayer();
-        int offsetx = (int) target.getBlockX() + context.randomInt(3, 7);
-        if (context.getRandom().nextBoolean()) {
-            offsetx = -offsetx; // 50/50 chance for the X to be negative
-        }
-        int offsetz = (int) target.getBlockZ() + context.randomInt(3, 7);
-        if (context.getRandom().nextBoolean()) {
-            offsetz = -offsetz; // same as above
+        if (target == null) {
+            return;
         }
 
-        int x = target.getBlockX() + offsetx;
-        int z = target.getBlockZ() + offsetz;
-        int y = (int) context.getLevel().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z); // gets the ground Y of X Z
+        LightningBolt lightningBolt = EntityType.LIGHTNING_BOLT.create(context.getLevel());
+        if (lightningBolt == null) {
+            return;
+        }
+
+        double distance = context.randomInt(6, 13);
+        double angle = context.getRandom().nextDouble() * Math.PI * 2.0;
+
+        int x = target.getBlockX() + (int) Math.round(Math.cos(angle) * distance);
+        int z = target.getBlockZ() + (int) Math.round(Math.sin(angle) * distance);
+        int y = context.getLevel().getHeight(Heightmap.Types.MOTION_BLOCKING_NO_LEAVES, x, z);
+
         lightningBolt.moveTo(x, y, z);
         context.getLevel().addFreshEntity(lightningBolt);
-
-
     }
-
 }

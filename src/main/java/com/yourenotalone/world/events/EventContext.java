@@ -1,6 +1,5 @@
 package com.yourenotalone.world.events;
 
-import com.yourenotalone.world.events.stuff.EventIdentity;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.MinecraftServer;
 import net.minecraft.server.level.ServerLevel;
