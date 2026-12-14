@@ -5,6 +5,7 @@ import com.yourenotalone.entity.broken.chasing.BrokenChasingEntity;
 import com.yourenotalone.entity.broken.real_chase.BrokenRealChaseEntity;
 import com.yourenotalone.entity.broken.story_stare.BrokenStoryStareEntity;
 import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
+import com.yourenotalone.entity.lost.LostEntity;
 import com.yourenotalone.entity.playersoul.stealitem.PlayerSoulStealItemEntity;
 import com.yourenotalone.entity.remnant.RemnantEntity;
 import com.yourenotalone.entity.watcher.WatcherEntity;
@@ -59,6 +60,13 @@ public final class ModEntities {
                     .sized(0.6f, 1.95f)
                     .clientTrackingRange(10)
                     .build("playersoul_stealitem"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<LostEntity>> LOST =
+            ENTITIES.register("lost", () -> EntityType.Builder
+                    .of(LostEntity::new, MobCategory.MONSTER)
+                    .sized(0.6f, 1.95f)
+                    .clientTrackingRange(10)
+                    .build("lost"));
 
     public static final DeferredHolder<EntityType<?>, EntityType<RemnantEntity>> REMNANT =
             ENTITIES.register("remnant", () -> EntityType.Builder
