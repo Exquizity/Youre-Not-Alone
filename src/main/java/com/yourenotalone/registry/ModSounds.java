@@ -18,6 +18,9 @@ public final class ModSounds {
     public static final DeferredHolder<SoundEvent, SoundEvent> BROKEN_KILL = sound("broken_kill");
     public static final DeferredHolder<SoundEvent, SoundEvent> BROKEN_CHASE = sound("broken_chase");
     public static final DeferredHolder<SoundEvent, SoundEvent> BROKEN_ENRAGING = sound("broken_enraging");
+    public static final DeferredHolder<SoundEvent, SoundEvent> UNIDENTIFIED_SCREAM = sound("unidentified_scream");
+    public static final DeferredHolder<SoundEvent, SoundEvent> UNIDENTIFIED_CHASE = sound("unidentified_chase");
+    public static final DeferredHolder<SoundEvent, SoundEvent> UNIDENTIFIED_SPAWN = sound("unidentified_spawn");
 
     private static DeferredHolder<SoundEvent, SoundEvent> sound(String name) {
         return SOUNDS.register(name, () -> SoundEvent.createVariableRangeEvent(

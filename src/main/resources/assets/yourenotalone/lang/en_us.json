@@ -4,5 +4,8 @@
   "yourenotalone.subtitle.rumble": "Rumbling",
   "yourenotalone.subtitle.remnant_spawn": "Something Arrives",
   "yourenotalone.subtitle.remnant_trigger": "It Noticed You",
-  "entity.yourenotalone.remnant": "Remnant"
+  "yourenotalone.subtitle.unidentified_scream": "Scream",
+  "yourenotalone.subtitle.unidentified_spawn": "Eerie Noise",
+  "entity.yourenotalone.remnant": "Remnant",
+  "entity.yourenotalone.unidentified": "Unidentified"
 }

@@ -7,6 +7,7 @@ import com.yourenotalone.entity.broken.story_stare.BrokenStoryStareEntity;
 import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
 import com.yourenotalone.entity.playersoul.stealitem.PlayerSoulStealItemEntity;
 import com.yourenotalone.entity.remnant.RemnantEntity;
+import com.yourenotalone.entity.unidentified.UnidentifiedEntity;
 import com.yourenotalone.entity.watcher.WatcherEntity;
 import com.yourenotalone.registry.ModEntities;
 import net.minecraft.world.entity.Mob;
@@ -26,6 +27,7 @@ public class EntityAttributes {
         event.put(ModEntities.WATCHER.get(), WatcherEntity.createAttributes().build());
         event.put(ModEntities.PLAYERSOUL_STEALITEM.get(), PlayerSoulStealItemEntity.createAttributes().add(Attributes.MOVEMENT_SPEED, 0.25).add(Attributes.ATTACK_DAMAGE, 3.0).build());
         event.put(ModEntities.REMNANT.get(), RemnantEntity.createAttributes().build());
+        event.put(ModEntities.UNIDENTIFIED.get(), UnidentifiedEntity.createAttributes().build());
         event.put(ModEntities.LOST.get(), Mob.createMobAttributes().add(Attributes.MAX_HEALTH, 60.0).build());
     }
 }

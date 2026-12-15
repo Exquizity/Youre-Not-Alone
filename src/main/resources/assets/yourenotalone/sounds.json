@@ -49,5 +49,28 @@
     "sounds": [
       "yourenotalone:broken_enraging"
     ]
+  },
+
+  "unidentified_scream": {
+    "category": "hostile",
+    "subtitle": "yourenotalone.subtitle.unidentified_scream",
+    "sounds": [
+      "yourenotalone:unidentified_scream"
+    ]
+  },
+
+  "unidentified_chase": {
+    "category": "hostile",
+    "sounds": [
+      "yourenotalone:unidentified_chase"
+    ]
+  },
+
+  "unidentified_spawn": {
+    "category": "hostile",
+    "subtitle": "yourenotalone.subtitle.unidentified_spawn",
+    "sounds": [
+      "yourenotalone:unidentified_spawn"
+    ]
   }
 }

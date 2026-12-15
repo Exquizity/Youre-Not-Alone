@@ -8,6 +8,7 @@ import com.yourenotalone.entity.broken.watching.BrokenWatchingEntity;
 import com.yourenotalone.entity.lost.LostEntity;
 import com.yourenotalone.entity.playersoul.stealitem.PlayerSoulStealItemEntity;
 import com.yourenotalone.entity.remnant.RemnantEntity;
+import com.yourenotalone.entity.unidentified.UnidentifiedEntity;
 import com.yourenotalone.entity.watcher.WatcherEntity;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.entity.EntityType;
@@ -74,6 +75,13 @@ public final class ModEntities {
                     .sized(0.6f, 1.8f)
                     .clientTrackingRange(64)
                     .build("remnant"));
+
+    public static final DeferredHolder<EntityType<?>, EntityType<UnidentifiedEntity>> UNIDENTIFIED =
+            ENTITIES.register("unidentified", () -> EntityType.Builder
+                    .of(UnidentifiedEntity::new, MobCategory.MONSTER)
+                    .sized(1.5f, 2.8f)
+                    .clientTrackingRange(64)
+                    .build("unidentified"));
 
     private ModEntities() {}
 }

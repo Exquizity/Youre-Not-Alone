@@ -1,0 +1,70 @@
+{
+	"format_version": "1.12.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.unidentified",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 3,
+				"visible_bounds_height": 3.5,
+				"visible_bounds_offset": [0, 1.25, 0]
+			},
+			"bones": [
+				{
+					"name": "root",
+					"pivot": [0, 9.5, -0.0833],
+					"rotation": [0, -90, 0]
+				},
+				{
+					"name": "left_arm",
+					"parent": "root",
+					"pivot": [0, 11, -3.5],
+					"cubes": [
+						{"origin": [-1, 10, -12], "size": [2, 2, 9], "uv": [0, 0]}
+					]
+				},
+				{
+					"name": "left_leg",
+					"parent": "root",
+					"pivot": [0, 8, -2],
+					"cubes": [
+						{"origin": [-1, 0, -3], "size": [2, 8, 2], "uv": [12, 21]}
+					]
+				},
+				{
+					"name": "right_leg",
+					"parent": "root",
+					"pivot": [0, 8, 2],
+					"cubes": [
+						{"origin": [-1, 0, 1], "size": [2, 8, 2], "uv": [22, 0]}
+					]
+				},
+				{
+					"name": "right arm",
+					"parent": "root",
+					"pivot": [0, 11, 4],
+					"cubes": [
+						{"origin": [-1, 10, 3], "size": [2, 2, 8], "uv": [0, 11]}
+					]
+				},
+				{
+					"name": "head",
+					"parent": "root",
+					"pivot": [0, 16, 0],
+					"cubes": [
+						{"origin": [-1, 14, -2], "size": [2, 4, 4], "uv": [0, 21]}
+					]
+				},
+				{
+					"name": "torso",
+					"parent": "root",
+					"pivot": [0, 11, 0],
+					"cubes": [
+						{"origin": [-1, 8, -3], "size": [2, 6, 6], "uv": [20, 11]}
+					]
+				}
+			]
+		}
+	]
+}
