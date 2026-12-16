@@ -75,7 +75,7 @@ public class UnidentifiedEntity extends PathfinderMob implements GeoEntity {
             return;
         }
 
-        level().playSound(null, blockPosition(), ModSounds.UNIDENTIFIED_SPAWN.get(), SoundSource.HOSTILE, 3.125f, 0.85f);
+        level().playSound(null, blockPosition(), ModSounds.UNIDENTIFIED_SPAWN.get(), SoundSource.HOSTILE, 6.25f, 0.85f);
     }
 
     @Override
@@ -93,7 +93,7 @@ public class UnidentifiedEntity extends PathfinderMob implements GeoEntity {
         );
 
         if (!lostNearby.isEmpty()) {
-            level().playSound(null, this.blockPosition(), ModSounds.UNIDENTIFIED_SCREAM.get(), SoundSource.HOSTILE, 1.0f, 0.65f);
+            level().playSound(null, this.blockPosition(), ModSounds.UNIDENTIFIED_SCREAM.get(), SoundSource.HOSTILE, 0.5f, 0.65f);
             for (LostEntity lost : lostNearby) {
                 lost.discard();
             }
@@ -123,7 +123,7 @@ public class UnidentifiedEntity extends PathfinderMob implements GeoEntity {
             }
         } else if (state == 2) {
             if (counter2 >= 4) {
-                getNavigation().moveTo(target.getX(), target.getY(), target.getZ(), 1.5);
+                getNavigation().moveTo(target.getX(), target.getY(), target.getZ(), 1.35);
                 counter2 = 0;
             }
         }
