@@ -1,5 +1,6 @@
 package com.yourenotalone.entity.unidentified;
 
+import com.yourenotalone.entity.lost.LostEntity;
 import com.yourenotalone.registry.ModSounds;
 import com.yourenotalone.util.EntityUtil;
 import com.yourenotalone.util.PlayerUtil;
@@ -20,6 +21,8 @@ import software.bernie.geckolib.animation.AnimatableManager;
 import software.bernie.geckolib.animation.AnimationController;
 import software.bernie.geckolib.animation.RawAnimation;
 import software.bernie.geckolib.util.GeckoLibUtil;
+
+import java.util.List;
 
 public class UnidentifiedEntity extends PathfinderMob implements GeoEntity {
     public static final String CONTROLLER = "main";
@@ -72,15 +75,35 @@ public class UnidentifiedEntity extends PathfinderMob implements GeoEntity {
             return;
         }
 
-        PlayerUtil.runForEachPlayerInRangeOfBlockpos(this.level(), this.blockPosition(), 50, player -> {
-            player.playNotifySound(ModSounds.UNIDENTIFIED_SPAWN.get(), SoundSource.PLAYERS, 1.0f, 0.85f);
-        });
+        level().playSound(null, blockPosition(), ModSounds.UNIDENTIFIED_SPAWN.get(), SoundSource.HOSTILE, 3.125f, 0.85f);
     }
 
     @Override
     public void tick() {
         super.tick();
+
+        if (level().isClientSide()) {
+            return;
+        }
+
+        List<LostEntity> lostNearby = level().getEntitiesOfClass(
+                LostEntity.class,
+                this.getBoundingBox().inflate(4.0),
+                entity -> entity.isAlive()
+        );
+
+        if (!lostNearby.isEmpty()) {
+            level().playSound(null, this.blockPosition(), ModSounds.UNIDENTIFIED_SCREAM.get(), SoundSource.HOSTILE, 1.0f, 0.65f);
+            for (LostEntity lost : lostNearby) {
+                lost.discard();
+            }
+        }
+
         ServerPlayer target = PlayerUtil.getPlayerInRangeOfBlockpos(level(), blockPosition(), 90);
+        if (target == null) {
+            return;
+        }
+
         counter++;
         counter2++;
 
